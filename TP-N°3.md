@@ -7,5 +7,5 @@ Cada repositorio en GitHub contiene una sección llamada Wiki, que se utiliza pa
 
 La **memoria estática** es cuando declaramos y trabajamos con variables para las cuales se reservará memoria al compilar el programa. Dicha memoria es reservada antes de la ejecución del programa y no se cambiará durante el transcurso de éste.
 
-Por otro lado, la **memoria dinámica** es cuando reservamos memoria en tiempo de ejecución, es decir, mientras el programa se ejecuta. El tamaño de la misma puede variar durante la ejecución del programa y depende del usuario. 
+Por otro lado, la **memoria dinámica** es cuando reservamos memoria en tiempo de ejecución, es decir, mientras el programa se ejecuta. El tamaño de la misma puede variar durante la ejecución del programa y depende del usuario. Es conveniente utilizarla en variables cuyo tamaño desconocemos y será definida por el usuario.
 
